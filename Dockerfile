@@ -1,4 +1,4 @@
-FROM quay.io/jupyter/datascience-notebook@sha256:b3b0849750de09ba0d1ef7c06f403ae91dfbb9e25b34fb2d179b4049eaf06d29 AS build
+FROM quay.io/jupyter/datascience-notebook@sha256:16cb77f283421adbb57dde3f9b5ab9a19ebead62812c23500dba3699ac7fa167 AS build
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
